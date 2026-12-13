@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Local test files
+/tests/test_main.py
+/tests/__pycache__/

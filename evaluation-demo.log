@@ -1,0 +1,35 @@
+실행 프로그램: python3 -u main.py
+실행 환경: 3.13.5
+종료 코드: 0
+
+전달한 입력:
+CONFIG SET maxmemory 6
+SET a 1
+SET b 2
+SET c 3
+GET a
+SET d 4
+GET b
+INFO memory
+EXPIRE a 0
+TTL a
+GET
+quit
+
+실제 표준 출력:
+mini-redis> OK
+mini-redis> OK
+mini-redis> OK
+mini-redis> OK
+mini-redis> "1"
+mini-redis> OK
+mini-redis> (nil)
+mini-redis> used_memory:6
+maxmemory:6
+evicted_keys:1
+mini-redis> (integer) 1
+mini-redis> (integer) -2
+mini-redis> (error) ERR wrong number of arguments for 'GET' command
+mini-redis> 
+실제 표준 오류:
+(없음)

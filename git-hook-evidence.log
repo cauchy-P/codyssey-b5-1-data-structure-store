@@ -1,0 +1,24 @@
+test_all_argument_counts (test_main.RedisTests.test_all_argument_counts) ... ok
+test_basic_and_memory (test_main.RedisTests.test_basic_and_memory) ... ok
+test_collision_and_threshold (test_main.RedisTests.test_collision_and_threshold) ... ok
+test_errors (test_main.RedisTests.test_errors) ... ok
+test_eviction_and_oom (test_main.RedisTests.test_eviction_and_oom) ... ok
+test_expiration_pruned_before_non_get_commands (test_main.RedisTests.test_expiration_pruned_before_non_get_commands) ... ok
+test_heap_pop_and_expiry_lru_invariants (test_main.RedisTests.test_heap_pop_and_expiry_lru_invariants) ... ok
+test_heap_reordering_and_ttl_update (test_main.RedisTests.test_heap_reordering_and_ttl_update) ... ok
+test_list_all_operations (test_main.RedisTests.test_list_all_operations) ... ok
+test_overwrite_oom_keeps_existing_state (test_main.RedisTests.test_overwrite_oom_keeps_existing_state) ... ok
+test_quoted_value (test_main.RedisTests.test_quoted_value) ... ok
+test_repl_process (test_main.RedisTests.test_repl_process) ... ok
+test_structure_forbidden_apis (test_main.RedisTests.test_structure_forbidden_apis) ... ok
+test_structures (test_main.RedisTests.test_structures) ... ok
+test_ttl_reset_and_delete_heap (test_main.RedisTests.test_ttl_reset_and_delete_heap) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.043s
+
+OK
+미확인: 학습자료의 체크 항목을 실제 동료 평가로 확인해야 합니다.
+error: failed to push some refs to '/tmp/codyssey-hooks.vs7T6Z/remote.git'
+
+Git dry-run push exit code: 1
