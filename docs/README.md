@@ -11,14 +11,14 @@ Python 3.8 이상에서 `python3 main.py`로 실행한다. 명령은 SET, GET, D
 
 ## 실행 증거
 
-- `evaluation-demo.log`: 실제 REPL 프로세스에 전달한 입력과 수집한 표준 출력·오류, 종료 코드.
-- `test-results.log`: 실제 자동 테스트 실행 결과.
+- `logs/evaluation-demo.log`: 실제 REPL 프로세스에 전달한 입력과 수집한 표준 출력·오류, 종료 코드.
+- `logs/test-results.log`: 실제 자동 테스트 실행 결과.
 - `requirements-checklist.md`: 명세의 개별 필수 요구, 증거와 상태.
 - `verification-checklist.md`: 평가 항목과 확인 방법의 연결.
-- `completion-results.log`: 동료 평가가 미확인인 현재 완료 점검 결과.
+- `logs/completion-results.log`: 동료 평가가 미확인인 현재 완료 점검 결과.
 
 ### Git 완료 점검 훅
 
-이 저장소는 `core.hooksPath`를 `.githooks`로 설정해 `git push` 전에 `tests/check-completion.sh`를 실행한다. 동료 평가 미확인 또는 테스트 실패 시 push가 차단된다. 로컬 설정은 복제본에 전파되지 않으므로 새 복제본에서는 `git config core.hooksPath .githooks`를 실행해야 한다. 이 훅은 에이전트 종료를 직접 가로채지 않으며, 완료 판정 전 `./tests/check-completion.sh`를 별도로 실행해야 한다. `git-hook-evidence.log`는 임시 로컬 저장소를 대상으로 한 실제 dry-run에서 미확인 상태가 push를 차단한 결과다.
+이 저장소는 `core.hooksPath`를 `.githooks`로 설정해 `git push` 전에 `tests/check-completion.sh`를 실행한다. 동료 평가 미확인 또는 테스트 실패 시 push가 차단된다. 로컬 설정은 복제본에 전파되지 않으므로 새 복제본에서는 `git config core.hooksPath .githooks`를 실행해야 한다. 이 훅은 에이전트 종료를 직접 가로채지 않으며, 완료 판정 전 `./tests/check-completion.sh`를 별도로 실행해야 한다. `logs/git-hook-evidence.log`는 임시 로컬 저장소를 대상으로 한 실제 dry-run에서 미확인 상태가 push를 차단한 결과다.
 
 로컬 단위 테스트 파일 `tests/test_main.py`는 로컬 작업 공간에서 관리합니다. 공개 저장소에는 실행 기록과 완료 점검 스크립트가 포함됩니다.

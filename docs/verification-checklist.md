@@ -36,10 +36,10 @@
 | 연결 리스트 6개 연산 및 O(1) | test_list_all_operations; 포인터만 갱신하므로 O(1)은 소스 검토 |
 | 직접 해시, 체이닝, 0.75 초과 배 확장 | test_structures 및 test_collision_and_threshold |
 | 최소 힙과 만료 | test_ttl_reset_and_delete_heap 및 test_heap_reordering_and_ttl_update |
-| 기본 명령·출력·UTF-8 메모리 | test_basic_and_memory 및 cli-evidence.log |
-| LRU·OOM·evicted_keys | test_eviction_and_oom 및 cli-evidence.log |
+| 기본 명령·출력·UTF-8 메모리 | test_basic_and_memory 및 logs/cli-evidence.log |
+| LRU·OOM·evicted_keys | test_eviction_and_oom 및 logs/cli-evidence.log |
 | TTL 및 정수 오류 | test_ttl_reset_and_delete_heap, test_errors |
-| REPL·종료 | cli-evidence.log 및 test_quoted_value |
+| REPL·종료 | logs/cli-evidence.log 및 test_quoted_value |
 | 내장 자료형 제한, 모듈 분리, docstring, 범위 | 소스 정적 검토: 자체 자료구조와 제한 범위 확인 |
 
 자동 테스트 통과가 모든 세부 명세의 검증을 뜻하지 않는다. 동료 설명 평가 전까지 전체 미완료.
@@ -53,4 +53,4 @@
 
 - 원본 항목 1은 테스트 및 REPL 시연으로 확인했다. 체크 항목별 테스트 연결은 `study-guide.md`를 참조한다. 테스트 범위를 벗어난 모든 입력에 대한 보증은 아니다.
 - 원본 항목 2~4는 설명·응용 능력에 대한 실제 학습자 평가가 없어 미확인이다. 준비된 답변은 능력 확인을 대신하지 않는다.
-- 자동 테스트와 미확인 동료 평가를 점검하는 Git pre-push 훅의 실패 차단을 임시 로컬 저장소 대상 dry-run으로 확인했다(`git-hook-evidence.log`). 에이전트 종료 자체는 이 훅으로 자동 차단되지 않는다.
+- 자동 테스트와 미확인 동료 평가를 점검하는 Git pre-push 훅의 실패 차단을 임시 로컬 저장소 대상 dry-run으로 확인했다(`logs/git-hook-evidence.log`). 에이전트 종료 자체는 이 훅으로 자동 차단되지 않는다.
